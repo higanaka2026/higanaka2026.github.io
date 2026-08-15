@@ -3,66 +3,367 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>higanaka2026</title>
+
+  <title>管理規約改訂案について</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      font-family: sans-serif;
-      background: #f5f5f5;
+      background: #f5f6f7;
       color: #333;
-      text-align: center;
+      font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Hiragino Kaku Gothic ProN",
+        "Yu Gothic",
+        "Meiryo",
+        sans-serif;
+      line-height: 1.85;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px 16px 50px;
     }
 
     header {
-      background: #333;
-      color: white;
-      padding: 40px 20px;
+      background: #ffffff;
+      padding: 30px 24px;
+      border-radius: 12px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
     }
 
     h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      line-height: 1.45;
+      color: #222;
+    }
+
+    .lead {
       margin: 0;
-      font-size: 40px;
+      color: #666;
+      font-size: 0.95rem;
     }
 
-    main {
-      padding: 50px 20px;
+    section {
+      background: #fff;
+      padding: 26px 24px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
     }
 
-    .box {
-      max-width: 700px;
-      margin: 0 auto;
-      padding: 30px;
-      background: white;
-      border-radius: 15px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    h2 {
+      margin: 0 0 18px;
+      padding-left: 12px;
+      border-left: 4px solid #555;
+      font-size: 1.25rem;
+      line-height: 1.5;
+      color: #222;
+    }
+
+    h3 {
+      margin: 22px 0 7px;
+      font-size: 1.05rem;
+      color: #333;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .message {
+      background: #f0f2f3;
+      border-radius: 9px;
+      padding: 18px;
+      margin-top: 18px;
+    }
+
+    .message strong {
+      color: #222;
+    }
+
+    .points {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .points li {
+      position: relative;
+      padding: 12px 0 12px 28px;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .points li:last-child {
+      border-bottom: none;
+    }
+
+    .points li::before {
+      content: "●";
+      position: absolute;
+      left: 5px;
+      top: 12px;
+      color: #666;
+    }
+
+    .documents {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .document {
+      display: block;
+      padding: 16px 18px;
+      border: 1px solid #d7dadd;
+      border-radius: 9px;
+      background: #f7f8f8;
+      color: #222;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .document:hover {
+      background: #eceeef;
+    }
+
+    .document .description {
+      display: block;
+      margin-top: 3px;
+      color: #666;
+      font-size: 0.88rem;
+      font-weight: normal;
+    }
+
+    .note {
+      margin-top: 16px;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    .closing {
+      text-align: center;
+      color: #555;
     }
 
     footer {
-      margin-top: 50px;
-      padding: 20px;
+      text-align: center;
       color: #777;
+      font-size: 0.8rem;
+      padding: 5px 0 20px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 10px 10px 35px;
+      }
+
+      header,
+      section {
+        padding: 22px 18px;
+        border-radius: 9px;
+      }
+
+      h1 {
+        font-size: 1.45rem;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+      }
+
+      body {
+        font-size: 15.5px;
+      }
     }
   </style>
 </head>
 
 <body>
 
-  <header>
-    <h1>higanaka2026.github.io</h1>
-  </header>
+  <div class="container">
 
-  <main>
-    <div class="box">
-      <h2>ようこそ！</h2>
-      <p>私のホームページです。</p>
-      <p>これから少しずつ作っていきます。</p>
-    </div>
-  </main>
+    <header>
+      <h1>管理規約改訂案について</h1>
+      <p class="lead">
+        今回の改訂の背景と、主な見直し内容をご案内します。
+      </p>
+    </header>
 
-  <footer>
-    © 2026 higanaka2026
-  </footer>
+
+    <section>
+      <h2>今回、なぜ改訂するの？</h2>
+
+      <p>
+        今回の改訂は、区分所有法の改正への対応をきっかけに行うものです。
+      </p>
+
+      <p>
+        管理規約の改正には総会での決議が必要であり、
+        何度も細かな改正を行うことは、組合員の皆さまにとっても
+        分かりにくく、手続きの負担にもなります。
+      </p>
+
+      <p>
+        そこで今回は、法改正への対応だけでなく、
+        この機会に、これまで40年以上運用してきた管理規約全体を見直しました。
+      </p>
+
+      <div class="message">
+        <strong>
+          今回の改訂は、マンションのルールを大きく変えることを
+          目的としたものではありません。
+        </strong>
+        <br><br>
+        これまでの規約の中で分かりにくくなっているところや、
+        現在の管理実態に合わせて整理した方がよいところを見直し、
+        今後も分かりやすく、運用しやすい規約にすることを目指しています。
+      </div>
+    </section>
+
+
+    <section>
+      <h2>今回の見直しの考え方</h2>
+
+      <p>
+        今回は、区分所有法の改正部分だけを直すのではなく、
+        管理規約全体を一通り見直しました。
+      </p>
+
+      <p>
+        具体的には、現在の規約と実際の管理・生活との間に
+        分かりにくいところがないか、条文の表現や構成に
+        分かりにくいところがないか、といった点から整理しています。
+      </p>
+
+      <p>
+        また、日常生活に関する細かなルールについては、
+        管理規約とは別に「使用細則」として整理することで、
+        それぞれの役割を分かりやすくすることも今回の見直しの一つです。
+      </p>
+    </section>
+
+
+    <section>
+      <h2>主な改訂ポイント</h2>
+
+      <ul class="points">
+
+        <li>
+          <strong>区分所有法の改正への対応</strong><br>
+          法改正の内容を反映し、現在の法令に合わせて規約を整理します。
+        </li>
+
+        <li>
+          <strong>管理規約全体の整理</strong><br>
+          長年の運用で分かりにくくなった条文や表現を見直します。
+        </li>
+
+        <li>
+          <strong>現在の生活・管理に合わせたルールの整理</strong><br>
+          民泊、賃貸、バルコニーなど、現在のマンション生活に関係する事項を整理します。
+        </li>
+
+        <li>
+          <strong>管理組合の運営方法の整理</strong><br>
+          総会、役員、理事会などの運営について、現在の法令や実務に合わせて整理します。
+        </li>
+
+        <li>
+          <strong>管理費・修繕積立金などの規定の整理</strong><br>
+          これまでの運用を踏まえ、使途や取扱いなどを分かりやすく整理します。
+        </li>
+
+        <li>
+          <strong>使用細則の整理</strong><br>
+          日常生活に関する細かなルールを「使用細則」としてまとめます。
+        </li>
+
+      </ul>
+    </section>
+
+
+    <section>
+      <h2>詳しい資料をご覧になりたい方へ</h2>
+
+      <p>
+        今回の改訂案について、さらに詳しく確認したい方は、
+        以下の資料をご覧ください。
+      </p>
+
+      <div class="documents">
+
+        <a class="document" href="kaitei.pdf" target="_blank">
+          📄 改訂案全文
+          <span class="description">
+            改訂後の管理規約全文をご覧いただけます。
+          </span>
+        </a>
+
+        <a class="document" href="shin-kyu.pdf" target="_blank">
+          📄 新旧対照表
+          <span class="description">
+            現在の規約と改訂案を条文ごとに比較できます。
+          </span>
+        </a>
+
+        <a class="document" href="shiyosaisoku.pdf" target="_blank">
+          📄 使用細則案
+          <span class="description">
+            日常生活に関するルールをまとめた使用細則案です。
+          </span>
+        </a>
+
+      </div>
+
+      <p class="note">
+        ※ 詳細な変更内容を確認したい場合は、新旧対照表をご覧ください。
+        改訂後の条文全体を確認したい場合は、改訂案全文をご覧ください。
+      </p>
+    </section>
+
+
+    <section>
+      <h2>ご質問・ご意見について</h2>
+
+      <p>
+        改訂案について、ご不明な点やご意見がありましたら、
+        理事会までお知らせください。
+      </p>
+
+      <p>
+        皆さまからいただいたご質問については、
+        必要に応じて整理したうえで、組合員の皆さまにも共有します。
+      </p>
+    </section>
+
+
+    <section class="closing">
+      <p>
+        今回の見直しについて、できるだけ分かりやすく
+        ご説明することを心がけています。
+      </p>
+      <p>
+        詳しい内容をご確認になりたい方は、上記の資料をご覧ください。
+      </p>
+    </section>
+
+
+    <footer>
+      管理規約改訂案
+    </footer>
+
+  </div>
 
 </body>
 </html>
